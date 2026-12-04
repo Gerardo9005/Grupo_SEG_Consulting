@@ -332,7 +332,7 @@ const textosLegales = {
     <p>Para consultas legales sobre cookies y privacidad:</p>
     <ul>
         <li>Correo: <a href="mailto:administracion@gruposegconsulting.com">administracion@gruposegconsulting.com</a></li>
-        <li>Teléfono: +52 (56) 36108290</li>
+        <li>Teléfono: +52 (56) 57941054</li>
     </ul>`,
 
     privacidad: `<div class="legal-modal-header">
